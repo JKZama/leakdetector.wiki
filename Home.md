@@ -10,35 +10,66 @@ Software should work with any UART compatible physical layer. We used MAX485 chi
 
 ### Table of Contents
 
-**Introduction**	
-Executive Summary	
-Background and Problem Statement	
-* Existing Works	
-* Global and Societal Context and Motivation	
-**Design and Methods**	
-Goal 1:  Develop an Initial Conceptual Design	
-Goal 2: Buy and Test Hardware	
+**Introduction**
+	
+Executive Summary
+	
+Background and Problem Statement
+	
+* Existing Works
+	
+* Global and Societal Context and Motivation
+	
+**Design and Methods**
+	
+Goal 1:  Develop an Initial Conceptual Design
+	
+Goal 2: Buy and Test Hardware
+	
 Goal 3: Write Software	
+
 Goal 4: Test the Final Design	
+
 Deliverable(s)	
+
 Specifications and Requirements	
+
 **Technical Approach and Results**	
+
 Final Design	
+
 Results	
+
 **Management**	
+
 Project Milestones	
+
 Encountered Challenges and Lessons Learned	
+
 Team Ethics Discussion	
+
 Budget	
+
 Funding Source	
+
 Human Safety Assessment	
+
 Member Credentials and Responsibilities	
+
 Teamwork	
+
 Jesse Zamazanuk (jkzq62@mst.edu, CpE major)	
+
 Aaron Harmon (afhpq4@mst.edu, CpE major)	
+
 Cory Moore (cdmz46@mst.edu, EE & CpE major)	
+
 Julia White (jwk8f@mst.edu, EE major)	
+
 **Conclusions and Future Work**	
+
 Conclusions and Lessons Learned	
+
 Suggested Improvements	
+
 References	
